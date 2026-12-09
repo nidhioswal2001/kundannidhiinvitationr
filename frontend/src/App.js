@@ -16,17 +16,16 @@ const showRituals = urlParams?.get("rituals") !== "false";
 
 const rituals = [
   { date: "28 JAN", title: "Ring Ceremony", note: "6:30 PM · Trishul Kala Bhavan, Davangere", icon: "sparkle" },
-  { date: "29 JAN", title: "Phool", note: "9:00 AM · At home", icon: "heart" },
-  { date: "29 JAN", title: "Paath", note: "3:30 PM · At home", icon: "heart" },
-  { date: "29 JAN", title: "Geet", note: "5:00 PM · Daivik Banquet Hall", icon: "sparkle" },
+  { date: "29 JAN", title: "Phool", note: "8:30 AM · At home", icon: "heart" },
+  { date: "29 JAN", title: "Paath", note: "10:30 AM · At home", icon: "heart" },
+  { date: "29 JAN", title: "Geet", note: "11:30 AM · Daivik Banquet Hall", icon: "sparkle" },
 ];
 
 const familyGroups = [
-  { title: "Heartfelt welcome by", names: ["RameshKumar Javanmal", "VinodKumar Javanmal", "Sayyam RameshKumar"] },
-  { title: "Cordially invited by", names: ["Usha RameshKumar", "Vanita VinodKumar", "Meena LalitKumarji", "Nalini Sanjayji", "Harsha Rajkumarji", "Sheetal Harshadji", "Snehal Rohitji", "Monika SayyamKumar", "Dia"] },
-  { title: "Welcome by", names: ["Mohanlal", "Narendrakumar", "Kishorekumar", "Kumarpal", "Mahipal", "Jeetendra", "Hemanth", "Jeetandra", "Rajiv", "Preetam", "Deepak", "Darshan", "Ketan", "Prish", "Parv", "Viraj", "and Entire Nimbajiya Family"] },
-  { title: "Special invitation from", names: ["Ruvee"] },
-  { title: "Nanihaal", names: ["Sanghvi Sha. Onkarmal Bhagwanji Rathod, Gokak"] },
+  { title: "Heartfelt welcome by", names: ["Chandrakanth Khumchandji", "DineshKumar Khumchandji"] },
+  { title: "Cordially invited by", names: ["Chandan Chandrakanth", "Harsha DineshKumar", "Rohith", "Snehal Rohithji", "Ruchika", "Ravika", "Trupti"] },
+  { title: "Welcome by", names: ["Parasmal", "KeerthiKumar", "RajeshKumar", "ChintuKumar", "Anup", "Nikhil", "Pavan", "Rushab", "Harshit", "Likith", "Vinay", "Khushal"] },
+  { title: "Special welcome by", names: ["Vihaan", "Reya", "Dhruti", "Dyuti", "Estella", "and Cruella"] },
 ];
 
 const schedule = [
@@ -46,8 +45,8 @@ const storyMilestones = [
 ];
 
 const blessings = [
-  { side: "Nidhi's grandparents", names: ["Late Javanmal Galbaji", "Late Jhumarbai Javanmal Galbaji"] },
   { side: "Kundan's grandparents", names: ["Late Khumchand Perajmal", "Late Laxmi bai Khumchandji"] },
+  { side: "Nidhi's grandparents", names: ["Late Javanmal Galbaji", "Late Jhumarbai Javanmal Galbaji"] },
 ];
 
 const proposalPhoto = "/images/proposal-era.jpg";
@@ -185,7 +184,7 @@ const Home = () => {
     <main className="invitation" data-testid="wedding-invitation">
       <nav className="nav" style={{ visibility: opened ? "visible" : "hidden" }}>
         <a className="brand" href="#top" data-testid="brand-link">
-          <img src={logoUrl} alt="Nidhi and Kundan logo" className="brand-logo" />
+          <img src={logoUrl} alt="Kundan and Nidhi logo" className="brand-logo" />
           <small>THE WEDDING OF</small>
         </a>
         <div className="nav-links">
@@ -211,7 +210,7 @@ const Home = () => {
           </Reveal>
           <Reveal delay={0.1}>
             <div className="hero-artwork-frame" data-testid="hero-artwork">
-              <img src={artworkUrl} alt="Nidhi and Kundan coffee couple artwork" />
+              <img src={artworkUrl} alt="Kundan and Nidhi coffee couple artwork" />
             </div>
           </Reveal>
           <Reveal delay={0.2}>
@@ -219,9 +218,9 @@ const Home = () => {
           </Reveal>
           <Reveal delay={0.3}>
             <h1 className="couple-names" data-testid="couple-names">
-              <span className="name-block"><b>Nidhi</b><i>D/O Vinod Kumar J<br />&amp; Vanita Vinod Kumar</i></span>
-              <span className="ampersand">&amp;</span>
               <span className="name-block"><b>Kundan</b><i>S/O Dinesh Kumar Jain<br />&amp; Harsha Dinesh Kumar</i></span>
+              <span className="ampersand">&amp;</span>
+              <span className="name-block"><b>Nidhi</b><i>D/O Vinod Kumar J<br />&amp; Vanita Vinod Kumar</i></span>
             </h1>
           </Reveal>
           <Reveal delay={0.4}>
@@ -252,9 +251,9 @@ const Home = () => {
                 <motion.div key="curtain-left" className="curtain curtain-left" data-testid="curtain-left" exit={{ x: "-104%" }} transition={{ duration: 1.6, ease: [0.76, 0, 0.24, 1] }} />
                 <motion.div key="curtain-right" className="curtain curtain-right" data-testid="curtain-right" exit={{ x: "104%" }} transition={{ duration: 1.6, ease: [0.76, 0, 0.24, 1] }} />
                 <motion.div key="curtain-face" className="curtain-face" exit={{ opacity: 0 }} transition={{ duration: 0.9, delay: 0.15 }}>
-                  <img src={logoUrl} alt="Nidhi and Kundan monogram" className="curtain-logo" data-testid="curtain-logo" />
+                  <img src={logoUrl} alt="Kundan and Nidhi monogram" className="curtain-logo" data-testid="curtain-logo" />
                   <p className="curtain-kicker">The wedding of</p>
-                  <p className="curtain-names">Nidhi <span>&amp;</span> Kundan</p>
+                  <p className="curtain-names">Kundan <span>&amp;</span> Nidhi</p>
                   <p className="curtain-date">02 · 02 · 2027</p>
                   <button className="open-button" onClick={openCurtains} data-testid="open-invitation-button">
                     <span>Open the invitation</span>
@@ -268,7 +267,7 @@ const Home = () => {
       </section>
 
       <div className="marquee" data-testid="editorial-marquee">
-        <div>NIDHI <span>✦</span> KUNDAN <span>✦</span> 02 FEBRUARY 2027 <span>✦</span> NIDHI <span>✦</span> KUNDAN <span>✦</span> 02 FEBRUARY 2027 <span>✦</span> </div>
+        <div>KUNDAN <span>✦</span> NIDHI <span>✦</span> 02 FEBRUARY 2027 <span>✦</span> KUNDAN <span>✦</span> NIDHI <span>✦</span> 02 FEBRUARY 2027 <span>✦</span> </div>
       </div>
 
       <section className="story section-grid" id="story">
@@ -389,8 +388,8 @@ const Home = () => {
       </section>
 
       <footer>
-        <img src={logoUrl} alt="Nidhi and Kundan logo" />
-        <p>With love, Nidhi &amp; Kundan</p>
+        <img src={logoUrl} alt="Kundan and Nidhi logo" />
+        <p>With love, Kundan &amp; Nidhi</p>
         <span>02 · 02 · 2027</span>
       </footer>
 
