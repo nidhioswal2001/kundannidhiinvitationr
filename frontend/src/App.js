@@ -17,13 +17,13 @@ const showRituals = urlParams?.get("rituals") !== "false";
 const rituals = [
   { date: "28 JAN", title: "Ring Ceremony", note: "6:30 PM · Trishul Kala Bhavan, Davangere", icon: "sparkle" },
   { date: "29 JAN", title: "Phool", note: "8:30 AM · At home", icon: "heart" },
-  { date: "29 JAN", title: "Paath", note: "10:30 AM · At home", icon: "heart" },
-  { date: "29 JAN", title: "Geet", note: "11:30 AM · Daivik Banquet Hall", icon: "sparkle" },
+  { date: "29 JAN", title: "Paath", note: "11:30 AM · At home", icon: "heart" },
+  { date: "29 JAN", title: "Geet", note: "12:00 PM · Daivik Banquet Hall", icon: "sparkle" },
 ];
 
 const familyGroups = [
   { title: "Heartfelt welcome by", names: ["Chandrakanth Khumchandji", "DineshKumar Khumchandji"] },
-  { title: "Cordially invited by", names: ["Chandan Chandrakanth", "Harsha DineshKumar", "Rohith", "Snehal Rohithji", "Ruchika", "Ravika", "Trupti"] },
+  { title: "Cordially invited by", names: ["Chandan Chandrakanth", "Harsha DineshKumar", "Rohith", "Snehal", "Rohithji", "Ruchika", "Ravika", "Trupti"] },
   { title: "Welcome by", names: ["Parasmal", "KeerthiKumar", "RajeshKumar", "ChintuKumar", "Anup", "Nikhil", "Pavan", "Rushab", "Harshit", "Likith", "Vinay", "Khushal"] },
   { title: "Special welcome by", names: ["Vihaan", "Reya", "Dhruti", "Dyuti", "Estella", "and Cruella"] },
 ];
@@ -203,9 +203,9 @@ const Home = () => {
             <div className="blessing" data-testid="hero-blessing">
               <img src="/images/ganesh.png" alt="Shri Ganesh" className="ganesh-symbol" data-testid="ganesh-symbol" />
               <p>|| श्री महावीराय नमः ||</p>
-              <p>|| श्री धर्मनाथाय नमः ||</p>
-              <p>|| श्री सुपार्श्वनाथाय नमः ||</p>
-              <p>||श्री भुआल माताजी नमः||</p>
+              <p>|| श्री अम्बेमातायै नमः ||</p>
+              <p>|| श्री वीतरागाय नमः ||</p>
+              <p>|| श्री गोयली खेतलाजी नमः ||</p>
             </div>
           </Reveal>
           <Reveal delay={0.1}>
