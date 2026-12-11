@@ -19,6 +19,7 @@ const rituals = [
   { date: "29 JAN", title: "Phool", note: "8:30 AM · At home", icon: "heart" },
   { date: "29 JAN", title: "Paath", note: "11:30 AM · At home", icon: "heart" },
   { date: "29 JAN", title: "Geet", note: "12:00 PM · Daivik Banquet Hall", icon: "sparkle" },
+  { date: "31 JAN", title: "Jon Chadava", note: "6:00 PM", icon: "sparkle" },
 ];
 
 const familyGroups = [
@@ -306,10 +307,10 @@ const Home = () => {
           <Reveal className="section-kicker"><span>✦</span><span>Pre-wedding rituals</span></Reveal>
           <Reveal className="weekend-head">
             <p className="eyebrow">Before the big day</p>
-            <h2>Four rituals.<br /><em>Blessings to begin.</em></h2>
+            <h2>Five rituals.<br /><em>Blessings to begin.</em></h2>
           </Reveal>
           <Reveal className="schedule-card" delay={0.15}>
-            <div className="schedule-head"><span>28 — 29 JAN</span><span>Davangere</span></div>
+            <div className="schedule-head"><span>28 — 31 JAN</span><span>Davangere</span></div>
             {rituals.map((item, i) => (
               <div className="event-row" key={item.title} data-testid={`ritual-row-${i}`}>
                 <div className="event-time"><Clock3 size={15} /> {item.date}</div>
