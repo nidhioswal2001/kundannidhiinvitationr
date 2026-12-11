@@ -24,13 +24,13 @@ const rituals = [
 
 const familyGroups = [
   { title: "Heartfelt welcome by", names: ["Chandrakanth Khumchandji", "DineshKumar Khumchandji"] },
-  { title: "Cordially invited by", names: ["Chandan Chandrakanth", "Harsha DineshKumar", "Rohith", "Snehal", "Rohithji", "Ruchika", "Ravika", "Trupti"] },
+  { title: "Cordially invited by", names: ["Chandan Chandrakanth", "Harsha DineshKumar", "Rohith", "Snehal", "Rohithji", "Ruchika", "Ravika", "Trupthi"] },
   { title: "Welcome by", names: ["Parasmal", "KeerthiKumar", "RajeshKumar", "ChintuKumar", "Anup", "Nikhil", "Pavan", "Rushab", "Harshit", "Likith", "Vinay", "Khushal"] },
   { title: "Special welcome by", names: ["Vihaan", "Reya", "Dhruti", "Dyuti", "Estella", "and Cruella"] },
 ];
 
 const schedule = [
-  { date: "01 FEB", title: "Arrival", note: "Welcoming our favourite people · Belagavi", icon: "pin" },
+  { date: "01 FEB", title: "Arrival", note: "Getting welcomed by our favourite people · Belagavi", icon: "pin" },
   { date: "01 FEB", title: "Sundowner Sangeet", note: "5:30 PM onwards · An evening of music and dance", icon: "sparkle" },
   { date: "02 FEB", title: "Carnival & Brunch Party", note: "10:00 AM onwards · Games, laughter and long tables", icon: "heart" },
   { date: "02 FEB", title: "Kundan ki Baraat", note: "3:00 PM · The groom arrives in style", icon: "sparkle" },
