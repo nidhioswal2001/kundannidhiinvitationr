@@ -5,7 +5,7 @@ import Lenis from "lenis";
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowUpRight, CalendarHeart, Camera, ChevronLeft, ChevronRight, Clock3, Heart, MapPin, Music2, Navigation, Pause, Quote, Send, Sparkles, X } from "lucide-react";
 
-const RSVP_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeGmfrM_MqM87Ra6o7bc4YKt9Eertrg0eyjXWM2tJgjId_f6g/viewform?usp=header";
+const RSVP_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeN374Dj7i_I7C4b4m5gY6xZOC1QIRxYFLazZYM8Yr5Y3_v8w/viewform";
 const firstPhoto = "/images/first-photo.jpg";
 
 const logoUrl = "/images/logo.jpg";
@@ -25,8 +25,9 @@ const rituals = [
 const familyGroups = [
   { title: "Heartfelt welcome by", names: ["Chandrakanth Khumchandji", "DineshKumar Khumchandji"] },
   { title: "Cordially invited by", names: ["Chandan Chandrakanth", "Harsha DineshKumar", "Rohith", "Snehal", "Rohithji", "Ruchika", "Ravika", "Trupthi"] },
-  { title: "Welcome by", names: ["Parasmal", "KeerthiKumar", "RajeshKumar", "ChintuKumar", "Anup", "Nikhil", "Pavan", "Rushab", "Harshit", "Likith", "Vinay", "Khushal"] },
+  { title: "Welcome by", names: ["Parasmalji", "KeerthiKumar", "RajeshKumar", "ChintuKumar", "Anup Kumar", "Nikhil", "Pavan", "Rushab", "Harshit", "Likith", "Bhavik", "Vinay", "Khushal"] },
   { title: "Special welcome by", names: ["Vihaan", "Reya", "Dhruti", "Dyuti", "Estella", "and Cruella"] },
+  { title: "Nanihaal", names: ["Vijay Kumar Gandhi"] },
 ];
 
 const schedule = [
@@ -203,9 +204,9 @@ const Home = () => {
           <Reveal>
             <div className="blessing" data-testid="hero-blessing">
               <img src="/images/ganesh.png" alt="Shri Ganesh" className="ganesh-symbol" data-testid="ganesh-symbol" />
-              <p>|| श्री महावीराय नमः ||</p>
-              <p>|| श्री अम्बेमातायै नमः ||</p>
+              <p>|| श्री महावीर स्वामीने नमः ||</p>
               <p>|| श्री वीतरागाय नमः ||</p>
+              <p>|| श्री अम्बेमाताया नमः ||</p>
               <p>|| श्री गोयली खेतलाजी नमः ||</p>
             </div>
           </Reveal>
@@ -219,9 +220,9 @@ const Home = () => {
           </Reveal>
           <Reveal delay={0.3}>
             <h1 className="couple-names" data-testid="couple-names">
-              <span className="name-block"><b>Kundan</b><i>S/O Dinesh Kumar Jain<br />&amp; Harsha Dinesh Kumar</i></span>
+              <span className="name-block"><b>Kundan</b><i>S/O Dinesh Kumar Jain<br />&amp; Harsha Dinesh Kumar<br />Davangere, Bavali (RJ)</i></span>
               <span className="ampersand">&amp;</span>
-              <span className="name-block"><b>Nidhi</b><i>D/O Vinod Kumar J<br />&amp; Vanita Vinod Kumar</i></span>
+              <span className="name-block"><b>Nidhi</b><i>D/O Vinod Kumar J<br />&amp; Vanita Vinod Kumar<br />Davangere, Kalandri (RJ)</i></span>
             </h1>
           </Reveal>
           <Reveal delay={0.4}>
@@ -381,7 +382,7 @@ const Home = () => {
         <Reveal className="rsvp-form-wrap" delay={0.15}>
           <div className="rsvp-card" data-testid="rsvp-card">
             <Heart size={26} />
-            <h3>Let us know you're coming</h3>
+            <h3>Looking forward to having you with us! Kindly let us know your expected time of arrival.</h3>
             <p>Tap below to fill a short RSVP form — your name, whether you'll join us, and the number of guests.</p>
             <a href={RSVP_FORM_URL} target="_blank" rel="noreferrer" className="rsvp-button" data-testid="rsvp-button">RSVP now <Send size={16} /></a>
           </div>
