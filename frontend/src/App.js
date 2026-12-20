@@ -5,7 +5,7 @@ import Lenis from "lenis";
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowUpRight, CalendarHeart, Camera, ChevronLeft, ChevronRight, Clock3, Heart, MapPin, Music2, Navigation, Pause, Quote, Send, Sparkles, X } from "lucide-react";
 
-const RSVP_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeN374Dj7i_I7C4b4m5gY6xZOC1QIRxYFLazZYM8Yr5Y3_v8w/viewform";
+const RSVP_FORM_URL = "https://forms.gle/NDrq5sWUV7D185CF6";
 const firstPhoto = "/images/first-photo.jpg";
 
 const logoUrl = "/images/logo.jpg";
